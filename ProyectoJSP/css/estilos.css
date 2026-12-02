@@ -1,0 +1,110 @@
+/* Estilos generales de la aplicacion de figuras geometricas */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f0f4f8;
+    margin: 0;
+    padding: 30px;
+}
+
+.contenedor {
+    max-width: 700px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 25px 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #1f3a5f;
+    border-bottom: 3px solid #2e86de;
+    padding-bottom: 8px;
+}
+
+.descripcion {
+    color: #555;
+    font-size: 14px;
+}
+
+.grupo-campos label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+    color: #333;
+}
+
+.grupo-campos input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.acciones {
+    margin-top: 20px;
+}
+
+.acciones button,
+.acciones .boton {
+    background: #2e86de;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px;
+}
+
+.acciones button:hover,
+.acciones .boton:hover {
+    background: #1f3a5f;
+}
+
+.mensaje {
+    padding: 12px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.mensaje.error {
+    background: #fdecea;
+    color: #b71c1c;
+    border-left: 4px solid #b71c1c;
+}
+
+.mensaje.exito {
+    background: #e8f5e9;
+    color: #1b5e20;
+    border-left: 4px solid #1b5e20;
+}
+
+.detalle {
+    font-style: italic;
+    color: #444;
+}
+
+table.resultados {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table.resultados th,
+table.resultados td {
+    border: 1px solid #ddd;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+table.resultados th {
+    background: #2e86de;
+    color: #fff;
+}
+
+table.resultados tr:nth-child(even) {
+    background: #f7f9fc;
+}
