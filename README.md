@@ -21,4 +21,4 @@ calcula sus propiedades (área, perímetro, etc.).
 2. Copiar la carpeta del proyecto en `tomcat/webapps/`.
 3. Iniciar Tomcat y abrir: `http://localhost:8080/ProyectoJSP/`
 
-Jeyson
+~Jeyson
