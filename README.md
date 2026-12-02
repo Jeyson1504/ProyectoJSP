@@ -15,4 +15,10 @@ calcula sus propiedades (área, perímetro, etc.).
 
 ## Estructura del proyecto
 
-##Jeyson --
+## Cómo ejecutarlo
+
+1. Tener instalado **Apache Tomcat 9+** y **JDK 8+**.
+2. Copiar la carpeta del proyecto en `tomcat/webapps/`.
+3. Iniciar Tomcat y abrir: `http://localhost:8080/ProyectoJSP/`
+
+Jeyson
